@@ -1,0 +1,8 @@
+{
+  "name": "Remix Metro Sprint",
+  "description": "A fast-paced 2D rooftop endless runner game with double jumps, slides, power-ups, and dynamic twilight parallax scenery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
